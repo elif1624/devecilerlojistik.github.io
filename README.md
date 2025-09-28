@@ -1,36 +1,159 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Deveciler Lojistik - Modern Web Sitesi
 
-## Getting Started
+Deveciler Lojistik için modern, responsive ve SEO dostu web sitesi. Next.js 14, TypeScript ve Tailwind CSS kullanılarak geliştirilmiştir.
 
-First, run the development server:
+## 🚀 Özellikler
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Modern Tasarım**: Temiz ve profesyonel görünüm
+- **Responsive**: Mobil, tablet ve desktop uyumlu
+- **SEO Optimized**: Meta tags, Open Graph, structured data
+- **Performance**: Hızlı yükleme ve optimizasyon
+- **Accessibility**: Erişilebilirlik standartlarına uygun
+- **TypeScript**: Tip güvenliği
+- **Tailwind CSS**: Modern CSS framework
+
+## 🛠️ Teknolojiler
+
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Animations**: Framer Motion
+- **Deployment**: Vercel (önerilen)
+
+## 📁 Proje Yapısı
+
+```
+deveci-lojistik/
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx          # Ana layout
+│   │   ├── page.tsx            # Ana sayfa
+│   │   └── globals.css         # Global stiller
+│   └── components/
+│       ├── layout/
+│       │   ├── Header.tsx      # Header component
+│       │   └── Footer.tsx      # Footer component
+│       └── ui/
+│           ├── HeroSection.tsx # Hero bölümü
+│           └── ServicesSection.tsx # Hizmetler bölümü
+├── public/
+│   └── images/                 # Görseller
+├── package.json
+├── tailwind.config.ts
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Kurulum
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Projeyi klonlayın:**
+```bash
+git clone <repository-url>
+cd deveci-lojistik
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Bağımlılıkları yükleyin:**
+```bash
+npm install
+```
 
-## Learn More
+3. **Geliştirme sunucusunu başlatın:**
+```bash
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+4. **Tarayıcıda açın:**
+```
+http://localhost:3000
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📱 Sayfalar
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Anasayfa**: Hero section, hizmetler, istatistikler
+- **Kurumsal**: Vizyon, misyon, değerler
+- **Hizmetlerimiz**: Proje taşımacılığı, ağır nakliyat, vb.
+- **Ekipmanlar**: Treyler ve ekipman bilgileri
+- **Referanslar**: Müşteri referansları
+- **İletişim**: İletişim bilgileri ve form
 
-## Deploy on Vercel
+## 🎨 Tasarım Sistemi
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Renkler
+- **Primary**: Mavi (#1e40af)
+- **Secondary**: Turuncu (#f59e0b)
+- **Accent**: Kırmızı (#dc2626)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Tipografi
+- **Font**: Inter
+- **Başlıklar**: Bold, büyük boyutlar
+- **Metin**: Regular, okunabilir boyutlar
+
+## 🔧 Geliştirme
+
+### Yeni Component Ekleme
+```bash
+# Component oluştur
+touch src/components/ui/NewComponent.tsx
+
+# Layout component için
+touch src/components/layout/NewLayout.tsx
+```
+
+### Stil Güncelleme
+- Tailwind CSS sınıfları kullanın
+- Özel stiller için `globals.css` dosyasını düzenleyin
+- Component-specific stiller için CSS modules kullanın
+
+## 📦 Build ve Deploy
+
+### Production Build
+```bash
+npm run build
+```
+
+### Vercel Deploy
+```bash
+# Vercel CLI ile
+vercel
+
+# Veya GitHub entegrasyonu ile
+# GitHub'a push yapın, Vercel otomatik deploy eder
+```
+
+## 🌐 Domain ve Hosting
+
+- **Domain**: devecilojistik.com
+- **Hosting**: Vercel (önerilen)
+- **SSL**: Otomatik (Vercel)
+- **CDN**: Global CDN (Vercel)
+
+## 📈 SEO Optimizasyonu
+
+- Meta tags
+- Open Graph
+- Structured data
+- Sitemap
+- Robots.txt
+- Performance optimization
+
+## 🔒 Güvenlik
+
+- HTTPS zorunlu
+- Security headers
+- CSP (Content Security Policy)
+- Rate limiting
+
+## 📞 İletişim
+
+- **Email**: info@devecilojistik.com
+- **Telefon**: +90 422 238 28 82
+- **Adres**: 6.Cadde No: 4, 44110 2. Osb/Yeşilyurt/Malatya
+
+## 📄 Lisans
+
+Bu proje Deveci Lojistik için özel olarak geliştirilmiştir.
+
+---
+
+**Deveci Lojistik** - 40 yıllık deneyimle profesyonel taşımacılık ve lojistik hizmetleri.
+# devecilerlojistik.github.io
